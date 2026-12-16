@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto YouTube creator pack: see why a video worked, then write the title, thumbnail and script" width="100%">
 </p>
 
-<h3 align="center">See why a video worked, then write the title, thumbnail, description and script.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">See why a video worked, then write the title, thumbnail, description and script.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-20-0b0b0b" alt="20 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** Outliers are your own videos, with ad views taken out. Another channel is added only if you paste its public titles and views.
 - **What you get:** A reason the last video worked, 10 titles, and a thumbnail built from a photo you attach. No generated face.
 - **Start:** Connect YouTube, then paste the kickoff in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask why your best recent video worked.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo deep dive for Dev's home coffee: a pour-over video at 18,400 views from search, a grinder tour at 1,900 where people left early, usual video 5,900 views">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo deep dive for Dev's home coffee: a pour-over video at 18,400 views from search, a grinder tour at 1,900 where people left early, usual video 5,900 views">
 </picture>
 
 The next step is a title, then a thumbnail from your own photo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo next steps for Dev's channel: pick a title, build a thumbnail from his own kettle photo, then write the description">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo next steps for Dev's channel: pick a title, build a thumbnail from his own kettle photo, then write the description">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
@@ -111,10 +112,35 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 | 6. Script my next video | a script sized to how long people keep watching. |
 | 7. My Monday channel check | one screen on this week against your own usual week. |
 
+### More examples
+
+The kickoff ranks your own videos against your usual video, with ad views taken out (`youtube-kickoff`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/outliers-dark.webp">
+  <img src="assets/outliers-light.webp" alt="Demo outlier list for Dev's home coffee: one video at 18,400 views, 3.1 times a usual of 5,900, and a grinder tour at 0.3 times">
+</picture>
+
+Prompt 2 gives ten titles, each with a fit score against your own winners. Fit is not a click prediction (`youtube-titles`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles-dark.webp">
+  <img src="assets/titles-light.webp" alt="Demo title list for Dev's home coffee: five of ten titles with a fit score, none copied from a past title">
+</picture>
+
+Prompt 3 lays out three thumbnails around a slot for your own photo. No generated face (`youtube-thumbnail`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs-dark.webp">
+  <img src="assets/thumbs-light.webp" alt="Demo thumbnail sheet for Dev's home coffee: three layouts with an empty slot for a kettle photo and no face">
+</picture>
+
+Demo data again: Dev's channel is invented.
+
 ## Good to know
 
 - **Read-only by default.** A post, a reply, a schedule or an ad change is shown first and waits for a yes.
-- **What needs Otto Pro:** Otto Pro can run the Monday channel check for you. The prompts only read.
+- **What needs Otto Pro:** Only posting or scheduling through Otto. The prompts only read. To get the Monday channel check every week, set it up as a scheduled task in Claude: open Scheduled in the left sidebar, choose Create with Claude, and have it run the check with Otto connected.
 - **Your numbers.** Comparisons use your own posts and your own recent weeks. A thin account is described as thin.
 - **Visuals are made in code** from your photos and posts. No generated faces.
 
