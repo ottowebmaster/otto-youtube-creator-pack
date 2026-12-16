@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-20-0b0b0b" alt="20 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
+  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Ask why your best recent video worked.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
-  <img src="assets/result-light.webp" alt="Demo deep dive for Dev's home coffee: a pour-over video at 18,400 views from search, a grinder tour at 1,900 where people left early, usual video 5,900 views">
+  <img src="assets/result-light.webp" alt="Demo deep dive for Dev's home coffee: a pour-over video at 184,300 views from search, a grinder tour at 18,700 where people left early, usual video 59,300 views">
 </picture>
 
 The next step is a title, then a thumbnail from your own photo.
@@ -118,7 +118,7 @@ The kickoff ranks your own videos against your usual video, with ad views taken 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/outliers-dark.webp">
-  <img src="assets/outliers-light.webp" alt="Demo outlier list for Dev's home coffee: one video at 18,400 views, 3.1 times a usual of 5,900, and a grinder tour at 0.3 times">
+  <img src="assets/outliers-light.webp" alt="Demo outlier list for Dev's home coffee: one video at 184,300 views, 3.1 times a usual of 59,300, and a grinder tour at 0.3 times">
 </picture>
 
 Prompt 2 gives ten titles, each with a fit score against your own winners. Fit is not a click prediction (`youtube-titles`).
