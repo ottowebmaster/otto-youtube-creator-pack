@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-20-0b0b0b" alt="20 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.10-0b0b0b" alt="version 0.1.10">
+  <img src="https://img.shields.io/badge/version-0.1.11-0b0b0b" alt="version 0.1.11">
 </p>
 
 ---
@@ -198,6 +198,18 @@ Yes, as a scheduled task in your own Claude: open Scheduled in the left sidebar,
 <summary><b>Is the YouTube creator pack free?</b></summary>
 
 Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Is there a limit on Otto's free plan?</b></summary>
+
+Yes. Without a paid Otto plan, Otto answers up to 25 data reads per workspace in any 24 hours. Checking what's connected doesn't count, and one prompt can use several reads. When they're used up, Otto says so, and reads come back as the 24 hours pass. Paid Otto plans raise or remove the limit.
+</details>
+
+<details>
+<summary><b>Which Claude plan do I need?</b></summary>
+
+Any plan, including Free. Claude lets Free, Pro, Max, Team and Enterprise accounts upload skills and add a custom connector such as Otto. Skills need code execution switched on in Claude's settings. The Free plan allows one custom connector, and Otto can be that one. On Team and Enterprise, an owner adds the connector for the organization first.
 </details>
 
 <details>
