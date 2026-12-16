@@ -1,0 +1,21 @@
+{
+  "theme": {
+    "extends": "clay",
+    "name": "Warm kitchen clay",
+    "description": "Soft plasticine cooks in a warm peach kitchen: round heads, button noses, rosy cheeks, chubby limbs, cream captions with a tomato underline.",
+    "palette": {"hero1": "#e4572e", "hero2": "#f3a712", "rival1": "#76b041", "rival2": "#5bc0eb", "wall": "#fbe4cf", "wallAlt": "#b8d8ba", "highlight": "#e4572e", "ground": "#e9c9a3"},
+    "captions": {"highlight": {"style": "underline", "color": "#e4572e", "text": "#5a3e3e"}}
+  },
+  "preview": {
+    "set": "room",
+    "props": ["counter", "stove", "fridge", "window", {"kind": "board", "label": "SALT + WATER"}, "shelf", "plant", "clock", "rug"],
+    "cast": [
+      {"name": "Cook", "outfit": {"top": {"style": "apron", "color": "hero1", "accent": "paper"}, "hat": {"style": "chef", "color": "#ffffff"}, "hair": {"style": "side", "color": "#5a3a2a"}}, "holds": "spoon"},
+      {"name": "Taster", "outfit": {"top": {"style": "tee", "color": "rival1"}, "glasses": true, "hair": {"style": "curly", "color": "#2d2a32"}, "skin": "tan"}, "holds": "mug"},
+      {"name": "Neighbour", "outfit": {"top": {"style": "shirt", "color": "rival2"}, "hair": {"style": "bun", "color": "#c47a3a"}, "skin": "deep"}}
+    ],
+    "captionLine": "Salt makes water boil slower",
+    "highlightWord": "slower",
+    "numberLine": "Water boils at 100 degrees"
+  }
+}

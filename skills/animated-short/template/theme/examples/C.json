@@ -1,0 +1,20 @@
+{
+  "theme": {
+    "extends": "poster",
+    "name": "Bold diner poster",
+    "description": "Graphic diner-poster cooks: flat-top heads, thick black lines, boots, hard light and blocky sets; condensed white captions on a black bar with a red key word box.",
+    "palette": {"hero1": "#d62828", "hero2": "#fcbf49", "rival1": "#003049", "rival2": "#2a9d8f", "wall": "#f1e3c8", "wallAlt": "#fcbf49", "highlight": "#d62828"}
+  },
+  "preview": {
+    "set": "room",
+    "props": ["counter", "stove", "fridge", "window", {"kind": "board", "label": "SALT + WATER"}, "shelf", "plant", "clock", "rug"],
+    "cast": [
+      {"name": "Cook", "outfit": {"top": {"style": "apron", "color": "hero1", "accent": "paper"}, "hat": {"style": "chef", "color": "#ffffff"}, "hair": {"style": "side", "color": "#5a3a2a"}}, "holds": "spoon"},
+      {"name": "Taster", "outfit": {"top": {"style": "tee", "color": "rival1"}, "glasses": true, "hair": {"style": "curly", "color": "#2d2a32"}, "skin": "tan"}, "holds": "mug"},
+      {"name": "Neighbour", "outfit": {"top": {"style": "shirt", "color": "rival2"}, "hair": {"style": "bun", "color": "#c47a3a"}, "skin": "deep"}}
+    ],
+    "captionLine": "Salt makes water boil slower",
+    "highlightWord": "slower",
+    "numberLine": "Water boils at 100 degrees"
+  }
+}

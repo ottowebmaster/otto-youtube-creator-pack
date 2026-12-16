@@ -1,0 +1,12 @@
+{
+  "name": "otto-youtube-creator-pack",
+  "version": "0.1.7",
+  "description": "Learn what wins in your niche, then write titles, build thumbnails from your own photos, write descriptions, tags and scripts, and turn long videos into Shorts.",
+  "author": {
+    "name": "Otto Webmaster",
+    "url": "https://ottowebmaster.com"
+  },
+  "license": "MIT",
+  "homepage": "https://ottowebmaster.com",
+  "repository": "https://github.com/ottowebmaster/otto-youtube-creator-pack"
+}

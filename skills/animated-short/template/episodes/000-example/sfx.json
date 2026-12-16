@@ -1,0 +1,7 @@
+{
+  "episode": "000-example",
+  "fps": 30,
+  "srcDir": "e000/sfx",
+  "note": "Silent example: no effects. Each effect: {id, file, startFrame, volume, trimStartSeconds, durationSeconds, fadeInSeconds, fadeOutSeconds, layer, shot, purpose}; startFrame is the absolute episode frame; files live in public/<srcDir>/.",
+  "effects": []
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "YouTube deep dive",
+    "accounts": [{"platform": "youtube", "handle": "Dev's home coffee (demo)", "url": "https://www.youtube.com/"}],
+    "platforms": ["youtube"],
+    "start": "Nov 17", "end": "Dec 14, 2026",
+    "baselineLabel": "your usual (last 50 uploads at least 30 days old)",
+    "generated": "Dec 15, 2026", "timezone": "America/Chicago",
+    "verdict": "Packaging: people who found \"Moka pot vs French press\" watched 58% of it, 1.3x your usual, but it got 1.1x your usual views. Search brought 41% of them, so try a new thumbnail first.",
+    "footnote": "Demo data. Ad views are taken out of every views and watch number. Otto can't read click-through rate; YouTube Studio shows it under Analytics, Reach."
+  },
+  "blocks": [
+    {"type": "stats", "title": "Moka pot vs French press (long-form, Nov 20, 25 days old)", "top": true, "items": [
+      {"label": "Views without ads", "value": 690, "baseline": 620, "note": "1.1x your usual, early read (views per day)"},
+      {"label": "Ad views", "value": 0},
+      {"label": "Watched, without ads", "value": 58, "baseline": 45, "unit": "%"},
+      {"label": "Average view duration (s)", "value": 302, "baseline": 236}]},
+    {"type": "table", "title": "Where viewers came from", "hint": "This video, ad views left out", "columns": [
+      {"key": "source", "label": "Source"}, {"key": "views", "label": "Views", "num": true},
+      {"key": "share", "label": "Share", "num": true, "fmt": "pct"}],
+     "rows": [{"source": "YouTube search", "views": 283, "share": 41},
+              {"source": "Suggested videos", "views": 207, "share": 30},
+              {"source": "Browse features", "views": 124, "share": 18}]},
+    {"type": "list", "title": "Searches that found it", "items": ["moka pot vs french press (61)", "best coffee maker for one (22)", "french press ratio (9)"]},
+    {"type": "cards", "title": "Verdict and fix", "items": [
+      {"title": "Packaging", "tag": "Test", "meta": "Reach middle (1.1x) · Hold high (1.3x)",
+       "body": "The people who came stayed; too few came. Search already brings 41%, so the title works for search: change the thumbnail first.",
+       "evidence": ["Watched 58% vs your usual 45% (n = 9 long-form videos)", "690 views without ads vs your usual 620"]}]},
+    {"type": "table", "title": "Your channel, last 28 days", "wide": true, "columns": [
+      {"key": "row", "label": ""}, {"key": "long", "label": "Long-form"}, {"key": "shorts", "label": "Shorts"}],
+     "rows": [{"row": "Views (ad views)", "long": "3,410 (0)", "shorts": "8,920 (1,200)"},
+              {"row": "Watched, without ads", "long": "47% vs usual 45%", "shorts": "71% vs usual 74%"},
+              {"row": "Uploads: outliers / weak", "long": "3: 0 / 1", "shorts": "11: 2 / 3"},
+              {"row": "Top sources", "long": "Search 38%, Suggested 33%, Browse 17%", "shorts": "Shorts feed 88%, Search 6%, Channel 3%"}]}
+  ],
+  "notes": ["Data through Dec 13: YouTube's last two days were still empty.", "Click-through rate and impressions are not available through Otto."],
+  "notesTitle": "Missing data"
+}

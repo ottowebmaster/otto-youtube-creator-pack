@@ -1,0 +1,48 @@
+{
+  "name": "Retro print",
+  "description": "Old print cartoon: round heads with big pupil eyes, white gloves and thin dark rubber-hose limbs, warm sepia-leaning sets on aged paper, slab-serif captions with a hard drop shadow.",
+  "format": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {
+    "outline": "#2b1b12", "skyTop": "#f6e7c1", "skyBottom": "#fbf1d9", "ground": "#d9b77c",
+    "wall": "#f1d9a7", "wallAlt": "#5c8a7a", "wood": "#9b5a32", "trim": "#fbf1d9", "foliage": "#5c8a4a", "metal": "#8a8577",
+    "hero1": "#d7443e", "hero2": "#2f6f73", "rival1": "#e8a33d", "rival2": "#6a4c93", "extras": "#c2b49a",
+    "highlight": "#e8a33d", "shadow": "#2b1b12", "paper": "#fdf6e3", "dark": "#2b1b12"
+  },
+  "grade": {"saturation": 0.82, "contrast": 1.08, "brightness": 1.0},
+  "fog": {"color": "#f3e2bb", "density": 0.4},
+  "character": {
+    "head": {"shape": "round", "ratio": 0.46, "width": 1.0},
+    "ears": {"style": "round"},
+    "eyes": {"style": "bigRound", "size": 1.25, "spacing": 0.9, "glint": true, "color": "outline"},
+    "brows": {"style": "none"},
+    "blush": {"on": true, "style": "oval", "color": "#e86a5c", "opacity": 0.35},
+    "nose": {"style": "button"},
+    "mouth": {"style": "filled"},
+    "torso": {"shape": "pear", "width": 1.0, "length": 0.5},
+    "limbs": {"style": "hose", "thickness": 10, "color": "outline", "trousers": "#2b1b12", "reach": 1},
+    "hands": {"style": "mitten", "size": 1.25, "color": "#fdf6e3"},
+    "shoes": {"style": "round", "color": "#2b1b12"},
+    "outline": {"width": 7, "color": "outline"},
+    "shading": {"style": "strip", "strength": 0.4},
+    "skin": {"light": "#fbe3c8", "medium": "#efc09a", "tan": "#cf9466", "deep": "#8a5a3c", "default": "light"}
+  },
+  "scene": {
+    "geometry": {"style": "chunky", "bevel": 1.2, "segments": 10},
+    "material": {"style": "matte", "roughness": 0.9},
+    "light": {"keyColor": "#ffe7b8", "keyIntensity": 2.3, "keyAngle": -40, "keyElevation": 50, "fillColor": "#fff1d6", "fillIntensity": 0.5, "ambient": 1.0, "ambientSky": "#fff3d6", "ambientGround": "#8a6a4a", "exposure": 1},
+    "shadows": {"softness": 0.4, "opacity": 0.5},
+    "tiltShift": false,
+    "vignette": 0.35,
+    "background": {"style": "paper", "texture": 0.35}
+  },
+  "captions": {
+    "font": "Alfa Slab One", "weight": 400, "case": "upper", "size": 106, "lineHeight": 1.02, "letterSpacing": 1,
+    "fill": "#fdf6e3",
+    "stroke": {"color": "#2b1b12", "width": 14},
+    "box": {"style": "none", "color": "#000000", "opacity": 0, "padding": 0, "radius": 0},
+    "highlight": {"style": "color", "color": "#e8a33d", "text": "#2b1b12"},
+    "position": 0.7, "wordsPerCaption": 2, "entrance": "pop",
+    "shadow": {"on": true, "color": "#2b1b12", "offsetY": 10, "blur": 0},
+    "numbersHighlight": true
+  }
+}

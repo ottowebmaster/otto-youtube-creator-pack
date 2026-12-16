@@ -1,0 +1,41 @@
+{
+  "name": "cartoon-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Narrated cartoon videos in code: flat 2D characters on 3D sets, styled by one theme file.",
+  "type": "commonjs",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "previews": "node scripts/render-previews.mjs",
+    "commit-theme": "node scripts/commit-theme.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "busy": "node scripts/busy.mjs",
+    "cast": "node scripts/render-cast.mjs",
+    "check-script": "python3 scripts/check-script.py",
+    "setstill": "node scripts/render-set.mjs",
+    "props": "node scripts/render-props.mjs",
+    "frames": "node scripts/frames.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "esbuild": "0.28.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

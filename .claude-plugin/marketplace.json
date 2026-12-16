@@ -1,0 +1,14 @@
+{
+  "name": "otto-youtube-creator-pack",
+  "owner": {
+    "name": "Otto Webmaster"
+  },
+  "plugins": [
+    {
+      "name": "otto-youtube-creator-pack",
+      "source": "./",
+      "description": "Learn what wins in your niche, then write titles, build thumbnails from your own photos, write descriptions, tags and scripts, and turn long videos into Shorts.",
+      "version": "0.1.7"
+    }
+  ]
+}

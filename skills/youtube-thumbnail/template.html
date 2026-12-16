@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- YouTube thumbnail template, 1280x720. Filled by make_thumbnails.py, which replaces each dollar-sign name.
+     Layouts: photo-left, photo-right, full-bleed, split, type-only. Text always sits on a solid colour,
+     so its contrast can be measured. Made with Otto Content Skills. License: MIT -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+$font_face
+:root {
+  --bg: $bg; --ink: $ink; --accent: $accent; --band: $band;
+  --font: $font_stack;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; }
+body { background: var(--bg); font-family: var(--font); font-weight: 900; position: relative; }
+.photo { position: absolute; overflow: hidden; background: #2b2b2b; }
+.photo img { width: 100%; height: 100%; object-fit: $fit; object-position: $focus; display: block; }
+.photo.framed { border: 10px solid var(--ink); border-radius: 18px; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+.words { position: absolute; display: flex; flex-direction: column; justify-content: center; gap: 4px;
+         color: var(--ink); text-transform: uppercase; line-height: 1; letter-spacing: -1px; overflow: hidden; }
+/* padding holds the glyphs' full height inside each line, so nothing is measured as cut off */
+.words span { display: block; white-space: nowrap; padding: .22em 0; }
+.words span + span { margin-top: -.4em; }
+.words .hl { color: var(--accent); }
+.band { position: absolute; background: var(--band); }
+.bar { position: absolute; background: var(--accent); }
+.logo { position: absolute; top: 28px; height: 64px; max-width: 220px; object-fit: contain; }
+.shape { position: absolute; border: 26px solid var(--accent); border-radius: 50%; opacity: .9; }
+
+/* photo-left: picture on the left 58%, words on a solid panel on the right */
+.photo-left .photo { left: 0; top: 0; width: 742px; height: 720px; }
+.photo-left .photo.framed { left: 40px; top: 60px; width: 680px; height: 600px; }
+.photo-left .words { left: 782px; top: 40px; width: 458px; height: 560px; align-items: flex-start; }
+.photo-left .bar { left: 782px; top: 620px; width: 160px; height: 14px; }
+.photo-left .logo { left: 782px; }
+
+/* photo-right: the mirror image */
+.photo-right .photo { right: 0; top: 0; width: 742px; height: 720px; }
+.photo-right .photo.framed { right: 40px; top: 60px; width: 680px; height: 600px; }
+.photo-right .words { left: 40px; top: 40px; width: 458px; height: 560px; align-items: flex-start; }
+.photo-right .bar { left: 40px; top: 620px; width: 160px; height: 14px; }
+.photo-right .logo { left: 40px; }
+
+/* full-bleed: picture fills the frame, words on a solid band across the top */
+.full-bleed .photo { left: 0; top: 0; width: 1280px; height: 720px; }
+.full-bleed .band { left: 0; top: 0; width: 1280px; height: 250px; }
+.full-bleed .words { left: 48px; top: 20px; width: 1184px; height: 210px; flex-direction: row; flex-wrap: wrap;
+                     align-content: center; align-items: center; column-gap: .25em; }
+.full-bleed .words span + span { margin-top: 0; }
+.full-bleed .bar { left: 0; top: 250px; width: 1280px; height: 12px; }
+.full-bleed .logo { display: none; }
+
+/* split: two pictures side by side (before / after), one word on a tag above each */
+.split .photo { top: 0; width: 632px; height: 720px; }
+.split .photo.one { left: 0; }
+.split .photo.two { left: 648px; }
+.split .bar { left: 632px; top: 0; width: 16px; height: 720px; }
+.split .tag { position: absolute; top: 36px; height: 170px; background: var(--band); color: var(--ink);
+              padding: 6px 28px; display: flex; align-items: center; text-transform: uppercase; line-height: 1.4;
+              white-space: nowrap; overflow: hidden; max-width: 560px; }
+.split .tag.one { left: 36px; }
+.split .tag.two { left: 684px; }
+.split .tag.hl { color: var(--accent); }
+.split .logo { display: none; }
+
+/* type-only: no picture; words large on the colour, one drawn ring for shape */
+.type-only .words { left: 72px; top: 60px; width: 700px; height: 540px; align-items: flex-start; }
+.type-only .shape { left: 860px; top: 90px; width: 280px; height: 280px; }
+.type-only .bar { left: 72px; top: 630px; width: 200px; height: 16px; }
+.type-only .logo { left: 980px; top: 440px; }
+</style>
+</head>
+<body class="$layout">
+$body
+<script>
+/* Fit the words: the largest size, from the maximum down to the minimum, that fits its box. Marks data-fit-px, or
+   data-overflow when even the smallest size does not fit (the words are too long: cut them). */
+function fit(box, maxPx, minPx) {
+  for (let px = maxPx; px >= minPx; px -= 2) {
+    box.style.fontSize = px + 'px';
+    if (box.scrollWidth <= box.clientWidth && box.scrollHeight <= box.clientHeight) {
+      box.dataset.fitPx = px; delete box.dataset.overflow; return;
+    }
+  }
+  box.dataset.fitPx = minPx; box.dataset.overflow = '1';
+}
+function fitAll() {
+  document.querySelectorAll('[data-fit]').forEach(b => fit(b, $max_px, $min_px));
+  document.body.dataset.fitted = '1';
+}
+fitAll();
+if (document.fonts) document.fonts.ready.then(fitAll);
+</script>
+</body>
+</html>

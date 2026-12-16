@@ -1,0 +1,48 @@
+{
+  "name": "Bold poster",
+  "description": "Flat graphic poster: square-topped heads with heavy black lines and dot eyes, sharp faceted sets in red, ink blue and cream under hard light, condensed block captions on a black bar.",
+  "format": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {
+    "outline": "#111111", "skyTop": "#f4ecd8", "skyBottom": "#efe2c4", "ground": "#e3cfa3",
+    "wall": "#f4ecd8", "wallAlt": "#1d4e89", "wood": "#c8553d", "trim": "#111111", "foliage": "#2a9d8f", "metal": "#8d99ae",
+    "hero1": "#e63946", "hero2": "#1d4e89", "rival1": "#f4a261", "rival2": "#2a9d8f", "extras": "#bdb2a0",
+    "highlight": "#ffd000", "shadow": "#111111", "paper": "#fffaf0", "dark": "#111111"
+  },
+  "grade": {"saturation": 1.15, "contrast": 1.12, "brightness": 1},
+  "fog": {"color": "#f4ecd8", "density": 0.12},
+  "character": {
+    "head": {"shape": "flatTop", "ratio": 0.38, "width": 1.05},
+    "ears": {"style": "none"},
+    "eyes": {"style": "dot", "size": 1.2, "spacing": 1.1, "glint": false, "color": "outline"},
+    "brows": {"style": "thick"},
+    "blush": {"on": false, "style": "oval", "color": "#e63946", "opacity": 0.3},
+    "nose": {"style": "none"},
+    "mouth": {"style": "filled"},
+    "torso": {"shape": "box", "width": 1.1, "length": 0.5},
+    "limbs": {"style": "tube", "thickness": 15, "color": "outline", "trousers": "#111111", "reach": 1},
+    "hands": {"style": "ball", "size": 1.1, "color": "skin"},
+    "shoes": {"style": "boot", "color": "#111111"},
+    "outline": {"width": 10, "color": "outline"},
+    "shading": {"style": "flat", "strength": 0},
+    "skin": {"light": "#ffe3c7", "medium": "#f2b98c", "tan": "#cf8f5f", "deep": "#7d4a2e", "default": "medium"}
+  },
+  "scene": {
+    "geometry": {"style": "sharp", "bevel": 0, "segments": 6},
+    "material": {"style": "matte", "roughness": 0.95},
+    "light": {"keyColor": "#fffdf5", "keyIntensity": 2.6, "keyAngle": -50, "keyElevation": 55, "fillColor": "#ffffff", "fillIntensity": 0.5, "ambient": 1.1, "ambientSky": "#ffffff", "ambientGround": "#b49a72", "exposure": 1},
+    "shadows": {"softness": 0.08, "opacity": 0.6},
+    "tiltShift": false,
+    "vignette": 0,
+    "background": {"style": "flat", "texture": 0}
+  },
+  "captions": {
+    "font": "Anton", "weight": 400, "case": "upper", "size": 132, "lineHeight": 1.0, "letterSpacing": 2,
+    "fill": "#fffaf0",
+    "stroke": {"color": "#111111", "width": 0},
+    "box": {"style": "bar", "color": "#111111", "opacity": 1, "padding": 22, "radius": 0},
+    "highlight": {"style": "box", "color": "#e63946", "text": "#fffaf0"},
+    "position": 0.72, "wordsPerCaption": 2, "entrance": "slide",
+    "shadow": {"on": false, "color": "#00000000", "offsetY": 0, "blur": 0},
+    "numbersHighlight": true
+  }
+}

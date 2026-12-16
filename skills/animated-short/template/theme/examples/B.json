@@ -1,0 +1,20 @@
+{
+  "theme": {
+    "extends": "papercut",
+    "name": "Recipe card paper",
+    "description": "Cut-paper cooks on a cream recipe-card world: bean heads with a paper edge, tapered limbs, mustard and teal, handwritten captions on paper tags.",
+    "palette": {"hero1": "#2a9d8f", "hero2": "#e9c46a", "rival1": "#e76f51", "rival2": "#264653", "wall": "#f4ead5", "wallAlt": "#d8e2c8", "wood": "#c08552", "highlight": "#e76f51"}
+  },
+  "preview": {
+    "set": "room",
+    "props": ["counter", "stove", "fridge", "window", {"kind": "board", "label": "SALT + WATER"}, "shelf", "plant", "clock", "rug"],
+    "cast": [
+      {"name": "Cook", "outfit": {"top": {"style": "apron", "color": "hero1", "accent": "paper"}, "hat": {"style": "chef", "color": "#ffffff"}, "hair": {"style": "side", "color": "#5a3a2a"}}, "holds": "spoon"},
+      {"name": "Taster", "outfit": {"top": {"style": "tee", "color": "rival1"}, "glasses": true, "hair": {"style": "curly", "color": "#2d2a32"}, "skin": "tan"}, "holds": "mug"},
+      {"name": "Neighbour", "outfit": {"top": {"style": "shirt", "color": "rival2"}, "hair": {"style": "bun", "color": "#c47a3a"}, "skin": "deep"}}
+    ],
+    "captionLine": "Salt makes water boil slower",
+    "highlightWord": "slower",
+    "numberLine": "Water boils at 100 degrees"
+  }
+}

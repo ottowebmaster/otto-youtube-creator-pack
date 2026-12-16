@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "YouTube kickoff",
+    "accounts": [{"platform": "youtube", "handle": "Dev's Home Coffee", "url": "https://www.youtube.com/"}],
+    "platforms": ["youtube"],
+    "start": "Oct 06", "end": "Dec 12, 2026",
+    "baselineLabel": "your usual (median of uploads at least 30 days old)",
+    "generated": "Dec 14, 2026", "timezone": "America/Chicago",
+    "verdict": "Grinder comparisons are your Shorts that win: median 2.6x your usual of 410 views across 6 videos. Your long-form is too new to judge: only 3 uploads are 30 days old.",
+    "footnote": "Example data for an invented channel."
+  },
+  "blocks": [
+    {"type": "stats", "title": "Your usual", "top": true, "items": [
+      {"label": "Shorts usual (median views)", "value": 410, "note": "last 31 uploads at least 30 days old"},
+      {"label": "Long-form usual", "value": 1180, "note": "too few to tell: 3 uploads at least 30 days old"},
+      {"label": "Views from ads", "value": 4, "unit": "%", "note": "Oct 06 to Dec 12: under 5%, not taken out"},
+      {"label": "Uploads read", "value": 50, "note": "Oct 06 to Dec 12"}]},
+    {"type": "table", "title": "Outliers and weakest", "hint": "Score = views / your usual. Early read = views per day, under 30 days old.", "wide": true,
+     "columns": [
+       {"key": "title", "label": "Video", "link": "url"}, {"key": "date", "label": "Date"}, {"key": "type", "label": "Type"},
+       {"key": "views", "label": "Views", "num": true}, {"key": "score", "label": "Score", "num": true, "fmt": "x"},
+       {"key": "watched", "label": "Watched", "num": true, "fmt": "pct"}, {"key": "label", "label": "Label", "pill": true}],
+     "rows": [
+       {"title": "Hand grinder vs electric: 30 days later", "url": "https://www.youtube.com/", "date": "Oct 20", "type": "Short", "views": 2460, "score": 6.0, "watched": 88, "label": "standout", "labelStatus": "winner"},
+       {"title": "I tried the cheapest grinder online", "url": "https://www.youtube.com/", "date": "Oct 29", "type": "Short", "views": 1310, "score": 3.2, "watched": 81, "label": "outlier", "labelStatus": "winner"},
+       {"title": "Burr vs blade: the taste test", "url": "https://www.youtube.com/", "date": "Dec 01", "type": "Short", "views": 900, "score": 2.4, "watched": 79, "label": "early read", "labelStatus": "young"},
+       {"title": "My morning cup, no talking", "url": "https://www.youtube.com/", "date": "Oct 14", "type": "Short", "views": 160, "score": 0.4, "watched": 52, "label": "weak", "labelStatus": "stalled"},
+       {"title": "Cafe tour, part 2", "url": "https://www.youtube.com/", "date": "Oct 24", "type": "Short", "views": 190, "score": 0.5, "watched": 47, "label": "weak", "labelStatus": "stalled"}],
+     "note": "Views are lifetime public counts. Ads were under 5% of views, so they were not taken out."},
+    {"type": "bars", "title": "Title patterns, Shorts", "fmt": "x", "items": [
+      {"label": "versus", "note": "6 videos", "value": 2.6, "display": "2.6x"},
+      {"label": "I tried", "note": "5 videos", "value": 1.9, "display": "1.9x"},
+      {"label": "question", "note": "9 videos", "value": 1.0, "display": "1.0x"},
+      {"label": "how-to", "note": "3 videos", "value": 1.4, "display": "1.4x", "dim": true}],
+     "note": "Median score per pattern. Faded: under 5 videos, too few to tell."},
+    {"type": "table", "title": "Thumbnails, long-form", "hint": "Only uploads you can open; Shorts are seen as the video itself",
+     "columns": [{"key": "title", "label": "Video", "link": "thumb"}, {"key": "face", "label": "Face"}, {"key": "words", "label": "Words", "num": true}, {"key": "layout", "label": "Layout"}],
+     "rows": [{"title": "Dialing in espresso at home", "thumb": "https://i.ytimg.com/vi/EXAMPLE/hqdefault.jpg", "face": "yes", "words": 3, "layout": "subject left, cup right"}],
+     "note": "Not judged yet: 3 long-form uploads is too few to tell."},
+    {"type": "list", "title": "What people search to find you (last 90 days)", "items": ["hand grinder review (210 views)", "cheap espresso setup (95 views)", "pour over ratio (60 views)"]}
+  ],
+  "notes": [
+    "Click-through rate and impressions aren't available through Otto; YouTube Studio shows them.",
+    "Data runs through Dec 12: YouTube reports lag about 2 days.",
+    "Channels like yours: not added yet. Say \"add channels like mine\"."
+  ],
+  "notesTitle": "Gaps"
+}

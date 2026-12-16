@@ -1,0 +1,48 @@
+{
+  "name": "Night neon",
+  "description": "After-dark city: tall oval heads with sleepy half-lid eyes, glowing white linework and thin neon-tube limbs, sharp toon-shaded sets in deep violet with magenta and cyan light, bright captions with a cyan glow.",
+  "format": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {
+    "outline": "#f5f3ff", "skyTop": "#0b0a1f", "skyBottom": "#2a1d55", "ground": "#1b1638",
+    "wall": "#2a2150", "wallAlt": "#3b1f5c", "wood": "#4b3a7a", "trim": "#ff3cac", "foliage": "#00c2a8", "metal": "#6c6f93",
+    "hero1": "#00e5ff", "hero2": "#7cff6b", "rival1": "#ff3cac", "rival2": "#ffb000", "extras": "#5b5680",
+    "highlight": "#ffe74c", "shadow": "#05040f", "paper": "#e8e6ff", "dark": "#05040f"
+  },
+  "grade": {"saturation": 1.25, "contrast": 1.12, "brightness": 0.96},
+  "fog": {"color": "#1d1540", "density": 0.7},
+  "character": {
+    "head": {"shape": "tallOval", "ratio": 0.36, "width": 0.95},
+    "ears": {"style": "pointy"},
+    "eyes": {"style": "halfLid", "size": 1.1, "spacing": 1.0, "glint": true, "color": "#120f2a"},
+    "brows": {"style": "thin"},
+    "blush": {"on": true, "style": "lines", "color": "#ff3cac", "opacity": 0.7},
+    "nose": {"style": "line"},
+    "mouth": {"style": "line"},
+    "torso": {"shape": "tapered", "width": 1.0, "length": 0.55},
+    "limbs": {"style": "hose", "thickness": 8, "color": "outline", "trousers": "#2a2150", "reach": 1},
+    "hands": {"style": "small", "size": 1.0, "color": "skin"},
+    "shoes": {"style": "pointy", "color": "#ff3cac"},
+    "outline": {"width": 5, "color": "outline"},
+    "shading": {"style": "strip", "strength": 0.7},
+    "skin": {"light": "#ffe0d4", "medium": "#e8b49a", "tan": "#c48a6a", "deep": "#7a4c3c", "default": "medium"}
+  },
+  "scene": {
+    "geometry": {"style": "sharp", "bevel": 0.3, "segments": 8},
+    "material": {"style": "toon", "roughness": 0.5},
+    "light": {"keyColor": "#ff5ccf", "keyIntensity": 2.6, "keyAngle": 60, "keyElevation": 35, "fillColor": "#00e5ff", "fillIntensity": 1.5, "ambient": 0.55, "ambientSky": "#4a3a9a", "ambientGround": "#100c24", "exposure": 1.05},
+    "shadows": {"softness": 0.3, "opacity": 0.6},
+    "tiltShift": true,
+    "vignette": 0.45,
+    "background": {"style": "gradient", "texture": 0}
+  },
+  "captions": {
+    "font": "Space Grotesk", "weight": 700, "case": "upper", "size": 104, "lineHeight": 1.02, "letterSpacing": 1,
+    "fill": "#ffffff",
+    "stroke": {"color": "#0b0a1f", "width": 10},
+    "box": {"style": "none", "color": "#000000", "opacity": 0, "padding": 0, "radius": 0},
+    "highlight": {"style": "color", "color": "#ffe74c", "text": "#0b0a1f"},
+    "position": 0.7, "wordsPerCaption": 2, "entrance": "slide",
+    "shadow": {"on": true, "color": "#00e5ffcc", "offsetY": 0, "blur": 26},
+    "numbersHighlight": true
+  }
+}
