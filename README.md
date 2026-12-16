@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-20-0b0b0b" alt="20 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
+  <img src="https://img.shields.io/badge/version-0.1.10-0b0b0b" alt="version 0.1.10">
 </p>
 
 ---
@@ -149,7 +149,7 @@ Demo data again: Dev's channel is invented.
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. Views, watch time and search terms come from the channel you connected. A missing number is named, not filled in.
+Yes. Views, watch time and search terms come from the channel you connected. A missing number is named, not filled in. With two channels, it asks which one first. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -165,11 +165,47 @@ No. It uses the photo you attach, or words and shapes if you don't attach one.
 </details>
 
 <details>
-<summary><b>I have two channels.</b></summary>
+<summary><b>What can Otto see on my YouTube channel?</b></summary>
 
-The prompt asks which channel before any numbers.
+Views, watch time, average view duration, traffic sources and the searches that found your videos, from the channel you connected. Ad views are taken out before a video is called a standout. What a kickoff learns is saved in a `brand/` folder in your own working folder, or, in claude.ai and ChatGPT, given to you as a card to paste back.
+</details>
+
+<details>
+<summary><b>My channel is new. Will it work?</b></summary>
+
+Your usual is the median views of your own uploads at least 30 days old, long videos and Shorts apart. If no upload is that old, it says there is no usual yet instead of borrowing one from other channels.
+</details>
+
+<details>
+<summary><b>Can it compare my channel with other channels?</b></summary>
+
+Yes, in stage 2 of the kickoff, after you say yes. Otto can't read another channel's analytics, so the skill reads public YouTube pages in the browser, or you paste titles and view counts. Only public views are used, and no title is copied.
+</details>
+
+<details>
+<summary><b>Will it upload or change my videos?</b></summary>
+
+No. Titles, descriptions, chapters, tags and thumbnails come back for you to add in YouTube Studio. The prompts only read the channel.
+</details>
+
+<details>
+<summary><b>Can I get the Monday channel check every week?</b></summary>
+
+Yes, as a scheduled task in your own Claude: open Scheduled in the left sidebar, choose Create with Claude, and have it run the check with Otto connected. It is not an Otto setting.
+</details>
+
+<details>
+<summary><b>Is the YouTube creator pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
 </details>
 
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
